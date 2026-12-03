@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #f4efe4;
+    color: #201d18;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html.dark {
+    background-color: #131210;
+    color: #f2ece1;
+  }
+
+  body {
+    min-height: 100vh;
+    background-image:
+      linear-gradient(90deg, rgba(32, 29, 24, 0.03) 1px, transparent 1px),
+      linear-gradient(180deg, rgba(32, 29, 24, 0.025) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+
+  html.dark body {
+    background-image:
+      linear-gradient(90deg, rgba(242, 236, 225, 0.03) 1px, transparent 1px),
+      linear-gradient(180deg, rgba(242, 236, 225, 0.025) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(118, 111, 98, 0.35);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(118, 111, 98, 0.6);
+}
