@@ -39,6 +39,7 @@ export const publications: Publication[] = [
     venue: 'PhD Thesis, Durham University',
     year: 2026,
     publisher: 'Durham University',
+    url: 'https://etheses.durham.ac.uk/id/eprint/16830/',
     type: 'Thesis',
     featured: true,
     firstAuthor: true,
@@ -48,6 +49,7 @@ export const publications: Publication[] = [
     bibtex: `@phdthesis{wong2026microwave,
   title={Microwave-to-optical Conversion via Rydberg Excitons in Cu2O},
   author={Wong, Horatio Q.X.},
+  url={https://etheses.durham.ac.uk/id/eprint/16830/},
   year={2026},
   school={Durham University}
 }`,
@@ -70,7 +72,7 @@ export const publications: Publication[] = [
     pages: '113018',
     year: 2024,
     publisher: 'IOP Publishing',
-    url: 'https://iopscience.iop.org/article/10.1088/1367-2630/ad8d78',
+    url: 'https://iopscience.iop.org/article/10.1088/1367-2630/ad8c74',
     type: 'Journal',
     featured: true,
     topics: ['Ultrastrong Driving', 'Rydberg Excitons', 'Microwave–Optical Transduction', 'Cu₂O'],
@@ -105,6 +107,7 @@ export const publications: Publication[] = [
     number: '3',
     year: 2024,
     publisher: 'AIP Publishing',
+    url: 'https://doi.org/10.1063/5.0192710',
     type: 'Journal',
     featured: true,
     topics: ['Microwave–Optical Transduction', 'Nonlinear Optics', 'Rydberg Excitons', 'Cu₂O'],
@@ -117,7 +120,8 @@ export const publications: Publication[] = [
   volume={9},
   number={3},
   year={2024},
-  publisher={AIP Publishing}
+  publisher={AIP Publishing},
+  url={https://doi.org/10.1063/5.0192710}
 }`,
   },
   {
@@ -145,27 +149,6 @@ export const publications: Publication[] = [
   author={Gerblich, Lasse and Dasanjh, Tamanna and Wong, Horatio QX and Ross, David and Novo, Leonardo and Chancellor, Nicholas and Kendon, Viv},
   journal={arXiv preprint arXiv:2407.06663},
   year={2024}
-}`,
-  },
-  {
-    id: 'brewincomputational',
-    title: 'Computational Modelling of Cu₂O at Durham University',
-    authors: [
-      'A. Brewin',
-      'L. Gallagher',
-      'H.Q.X. Wong',
-      'R. Potvliege',
-      'S. Clark',
-      'M.P.A. Jones',
-    ],
-    venue: 'Durham University Research Output',
-    type: 'Modelling',
-    topics: ['Computational Physics', 'Rydberg Excitons', 'Cu₂O'],
-    summary:
-      'High-dimensional eigenvalue and Floquet numerical modelling of valence-band mixing, crystal symmetry, and dressed Rydberg exciton states in cuprous oxide on Durham HPC clusters.',
-    bibtex: `@article{brewincomputational,
-  title={Computational Modelling of Cu2O at Durham University},
-  author={Brewin, A and Gallagher, L and Wong, HQX and Potvliege, R and Clark, S and Jones, MPA}
 }`,
   },
 ];

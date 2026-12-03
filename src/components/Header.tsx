@@ -12,7 +12,6 @@ const navItems = [
   { label: 'Research', href: '#research' },
   { label: 'Publications', href: '#publications' },
   { label: 'Updates', href: '#updates' },
-  { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -24,30 +23,12 @@ export const Header: React.FC<HeaderProps> = ({ darkMode, onToggleDarkMode }) =>
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5 sm:px-8">
         <a
           href="#"
-          className="group flex items-center gap-3 focus:outline-none"
+          className="focus:outline-none"
           aria-label={`${academicProfile.name} home`}
         >
-          <span
-            aria-hidden="true"
-            className="relative inline-flex h-9 w-9 items-center justify-center overflow-hidden border border-ink/20 bg-gradient-to-br from-ink via-[#283f4a] to-cobalt font-sans text-xs font-black text-paper shadow-sm transition-transform group-hover:scale-[1.03] dark:border-paper/20"
-          >
-            <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 border-r border-t border-paper/40" />
-            <span className="absolute bottom-1.5 left-1.5 h-2 w-2 border-b border-l border-paper/40" />
-            <span className="absolute left-1.5 top-1.5 leading-none">
-              {academicProfile.monogram[0]}
-            </span>
-            <span className="absolute bottom-1.5 right-1.5 leading-none">
-              {academicProfile.monogram[1]}
-            </span>
+          <span className="font-serif text-lg font-semibold tracking-tight text-ink dark:text-night-ink">
+            {academicProfile.name}
           </span>
-          <div className="flex flex-col">
-            <span className="font-serif text-lg font-semibold tracking-tight text-ink dark:text-night-ink">
-              {academicProfile.name}
-            </span>
-            <span className="hidden font-mono text-[10px] uppercase tracking-widest text-ink-muted sm:block dark:text-night-muted">
-              Durham Physics · Quantum Optics
-            </span>
-          </div>
         </a>
 
         <nav className="hidden items-center gap-6 md:flex" aria-label="Primary navigation">

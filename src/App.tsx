@@ -32,7 +32,7 @@ export const App: React.FC = () => {
     <div className="min-h-screen text-ink transition-colors dark:text-night-ink">
       <Header darkMode={darkMode} onToggleDarkMode={() => setDarkMode((prev) => !prev)} />
       <main>
-        <Hero darkMode={darkMode} />
+        <Hero />
         <BioSection />
         <ResearchSection
           onSelectTopicFilter={(ids, label) => setSubsetFilter({ ids, label })}

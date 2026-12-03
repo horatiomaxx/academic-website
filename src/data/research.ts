@@ -35,7 +35,7 @@ export const researchThemes: ResearchTheme[] = [
     details:
       'At high principal quantum numbers, adjacent Rydberg levels are separated by only a few GHz. Moderate microwave powers push the system into the ultrastrong driving regime, producing multi-photon sidebands, state hybridization, and Autler–Townes/Floquet manifolds that require non-perturbative numerical modelling.',
     keyMetrics: ['Beyond RWA (Ω ≈ ω₀)', 'Floquet Hamiltonian solver', 'Valence-band luttinger mixing'],
-    relatedPubIds: ['brewin2024microwave', 'brewincomputational'],
+    relatedPubIds: ['brewin2024microwave'],
   },
   {
     id: 'quantum-walks',

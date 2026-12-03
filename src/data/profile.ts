@@ -4,7 +4,10 @@ export const academicProfile = {
   role: 'Quantum Optics & Condensed Matter Physicist',
   credentials: 'PhD in Physics · Durham University',
   location: 'Durham, United Kingdom',
-  email: 'horatio.wong@example.com', // Update with preferred academic contact email
+  // Paste your Formspree endpoint (e.g. 'https://formspree.io/f/your-id') to receive form submissions privately
+  contactFormEndpoint: 'https://formspree.io/f/mbgyrgya',
+  // Drop your portrait image into academic/public/media/ and set e.g. '/media/portrait.jpg'
+  photoUrl: '',
   heroTagline:
     'Investigating Rydberg excitons in cuprous oxide (Cu₂O) for microwave-to-optical quantum transduction, cavity-enhanced nonlinear optics, and quantum information processing.',
   links: {
@@ -13,9 +16,8 @@ export const academicProfile = {
     arxiv: 'https://arxiv.org/search/?query=Wong%2C+Horatio&searchtype=author',
     cvUrl: '#publications',
   },
-  shortBio:
-    'Horatio Q.X. Wong completed his PhD in Physics at Durham University (2026), where his thesis explored microwave-to-optical conversion via Rydberg excitons in cuprous oxide (Cu₂O). His research spans solid-state Rydberg spectroscopy, cavity-enhanced nonlinear photonics, giant microwave–optical Kerr nonlinearities, and continuous-time quantum walk algorithms.',
-  longBio: [
+  bio: [
+    'I am an experimental and computational physicist specialising in solid-state quantum optics and light–matter interactions in cuprous oxide (Cu₂O). I completed my PhD in the Department of Physics at Durham University (2026) with the thesis "Microwave-to-optical Conversion via Rydberg Excitons in Cu₂O", working within the Durham Rydberg Exciton and Quantum Light–Matter research group.',
     'I am an experimental and computational physicist specialising in solid-state quantum optics and light–matter interactions in cuprous oxide (Cu₂O). I completed my PhD in the Department of Physics at Durham University (2026) with the thesis "Microwave-to-optical Conversion via Rydberg Excitons in Cu₂O", working within the Durham Rydberg Exciton and Quantum Light–Matter research group.',
     'Rydberg excitons—solid-state analogues of highly excited Rydberg atoms—exhibit giant electric dipole moments scaling with principal quantum number and strong optical nonlinearities in a monolithic crystal platform. My work explores how coupling these states to optical microcavities and microwave resonators unlocks giant Kerr nonlinearities, ultrastrong microwave driving phenomena, and cavity-enhanced second-harmonic generation.',
     'Alongside experimental cryogenic spectroscopy and computational modelling of Cu₂O exciton spectra, I have collaborated on continuous-time quantum computing theory, demonstrating performance advantages of multistage quantum walks over the Quantum Approximate Optimization Algorithm (QAOA).',
@@ -26,11 +28,11 @@ export const academicProfile = {
     { name: 'UK Collaborations', detail: 'Cardiff · St Andrews · Strathclyde', period: '2024 – 2026' },
   ],
   interests: [
-    'Rydberg Excitons in Cu₂O',
-    'Microwave-to-Optical Transduction',
-    'Cavity Nonlinear Photonics (SHG & Kerr)',
-    'Ultrastrong Microwave Driving',
-    'Cryogenic Optical Spectroscopy',
-    'Quantum Walks & Quantum Optimization',
+    'Rydberg Excitons in Cu₂O & ZnP₂',
+    'Solid-state quantum interfaces',
+    'Microwave-to-optical transduction',
+    'Nonlinear optics',
+    'Cryogenic optical spectroscopy',
+    'Quantum algorithms & optimisation',
   ],
 };
