@@ -6,7 +6,7 @@ export const researchThemes: ResearchTheme[] = [
     category: 'Quantum Optics',
     title: 'Microwave-to-Optical Conversion via Rydberg Excitons',
     summary:
-      'Bridging superconducting-scale microwave frequencies and telecom/visible optical photons using giant dipole transitions between high-$n$ Rydberg exciton states in Cu₂O.',
+      'Bridging microwave and optical frequencies using giant dipole transitions between high-$n$ Rydberg exciton states in Cu₂O.',
     relatedPubIds: ['wong2026microwave', 'pritchett2024giant', 'brewin2024microwave'],
   },
   {

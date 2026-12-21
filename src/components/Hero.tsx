@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { BookOpen, Crop, ExternalLink, GraduationCap, Upload, User } from 'lucide-react';
+import { BookOpen, Crop, ExternalLink, GraduationCap, Linkedin, Upload, User } from 'lucide-react';
 import { academicProfile } from '../data/profile';
 import { publications } from '../data/publications';
 import { ProfilePhotoCropModal } from './ProfilePhotoCropModal';
@@ -137,6 +137,16 @@ export const Hero: React.FC = () => {
             >
               <BookOpen className="h-3.5 w-3.5" />
               <span>Publications ({publications.length})</span>
+            </a>
+            <a
+              href={academicProfile.links.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 border border-line bg-paper-card px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-cobalt hover:text-cobalt dark:border-night-line dark:bg-night-card dark:text-night-ink dark:hover:border-brass dark:hover:text-brass"
+            >
+              <Linkedin className="h-3.5 w-3.5 text-cobalt dark:text-brass" />
+              <span>LinkedIn</span>
+              <ExternalLink className="h-3 w-3 opacity-60" />
             </a>
           </div>
         </div>
