@@ -1,12 +1,13 @@
 import React from 'react';
 import { ExternalLink } from 'lucide-react';
 import { recentUpdates } from '../data/timeline';
+import { RichText } from './RichText';
 
 export const UpdatesAndExperience: React.FC = () => {
   return (
       <section
         id="updates"
-        className="border-b border-line/90 bg-paper-deep/35 py-14 sm:py-20 dark:border-night-line dark:bg-night-deep/45"
+        className="border-b border-line/90 py-14 sm:py-20 dark:border-night-line"
       >
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
@@ -35,7 +36,10 @@ export const UpdatesAndExperience: React.FC = () => {
                       </span>
                     </div>
                     <div className="text-sm leading-relaxed text-ink-soft sm:col-span-9 dark:text-night-soft">
-                      <span>{upd.text} </span>
+                      <span>
+                        <RichText text={upd.text} />
+                        {upd.linkUrl && upd.linkLabel ? ' ' : null}
+                      </span>
                       {upd.linkUrl && upd.linkLabel && (
                         <a
                           href={upd.linkUrl}

@@ -45,3 +45,8 @@
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(118, 111, 98, 0.6);
 }
+
+/* Match inline KaTeX sizing to surrounding editorial typography */
+.katex {
+  font-size: 1.08em;
+}

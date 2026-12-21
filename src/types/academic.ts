@@ -1,5 +1,3 @@
-export type PublicationType = 'Journal' | 'Preprint' | 'Thesis' | 'Modelling';
-
 export interface Publication {
   id: string;
   title: string;
@@ -10,48 +8,69 @@ export interface Publication {
   number?: string;
   pages?: string;
   publisher?: string;
-  arxivId?: string;
   url?: string;
-  type: PublicationType;
-  featured?: boolean;
-  firstAuthor?: boolean;
-  topics: string[];
-  summary: string;
-  bibtex: string;
 }
 
 export interface ResearchTheme {
   id: string;
-  category: 'Quantum Optics' | 'Nonlinear Photonics' | 'Quantum Computing' | 'Theory & Modelling';
-  eyebrow: string;
+  category: 'Quantum Optics' | 'Nonlinear Optics' | 'Quantum Algorithm' | 'Others';
   title: string;
   summary: string;
-  details: string;
-  keyMetrics: string[];
   relatedPubIds: string[];
-}
-
-export interface TimelineItem {
-  id: string;
-  period: string;
-  role: string;
-  institution: string;
-  location: string;
-  description: string[];
-  highlights?: string[];
 }
 
 export interface UpdateItem {
   id: string;
   date: string;
-  year: string;
   badge: string;
   text: string;
   linkLabel?: string;
   linkUrl?: string;
 }
 
-export interface SkillGroup {
-  category: string;
-  items: string[];
+export type ConferencePresentationType = 'Talk' | 'Poster';
+
+export interface ConferenceItem {
+  id: string;
+  conference: string;
+  location: string;
+  date: string;
+  presentationType: ConferencePresentationType;
+  title: string;
+  description?: string;
+  photoUrl?: string;
+  photoAlt?: string;
+  photoCaption?: string;
+  url?: string;
+}
+
+export interface TeachingRole {
+  id: string;
+  role: string;
+  institution: string;
+  period: string;
+  category: 'University' | 'Tutoring';
+  summary: string;
+}
+
+export interface TeachingCredential {
+  title: string;
+  issuer: string;
+  year: string;
+  detail: string;
+}
+
+export interface TeachingSubjectGroup {
+  level: string;
+  topics: string[];
+}
+
+export interface TeachingProfile {
+  overview: string;
+  credential: TeachingCredential;
+  roles: TeachingRole[];
+  subjects: TeachingSubjectGroup[];
+  superprofUrl?: string;
+  inquiryNote: string;
+  inquiryCtaLabel: string;
 }

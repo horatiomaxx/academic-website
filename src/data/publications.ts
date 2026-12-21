@@ -17,20 +17,7 @@ export const publications: Publication[] = [
     ],
     venue: 'arXiv preprint arXiv:2611.09705',
     year: 2026,
-    arxivId: '2611.09705',
     url: 'https://arxiv.org/abs/2611.09705',
-    type: 'Preprint',
-    featured: true,
-    firstAuthor: true,
-    topics: ['Rydberg Excitons', 'Cavity Nonlinear Optics', 'Cu₂O'],
-    summary:
-      'Demonstrates resonant optical cavity enhancement of second-harmonic generation mediated by high-lying Rydberg exciton states in cuprous oxide, establishing a pathway toward chip-integrated nonlinear quantum photonics.',
-    bibtex: `@article{wong2026cavity,
-  title={Cavity-enhanced second harmonic generation from Rydberg excitons in Cu $ \\_2 $ O},
-  author={Wong, Horatio QX and Sawicki, Krzysztof and Fisher, Madeleine and Lynch, Stephen A and Langbein, Wolfgang and Rajendran, Sai Kiran and Ohadi, Hamid and Jones, Matthew and Gallagher, Liam AP},
-  journal={arXiv preprint arXiv:2611.09705},
-  year={2026}
-}`,
   },
   {
     id: 'wong2026microwave',
@@ -40,19 +27,6 @@ export const publications: Publication[] = [
     year: 2026,
     publisher: 'Durham University',
     url: 'https://etheses.durham.ac.uk/id/eprint/16830/',
-    type: 'Thesis',
-    featured: true,
-    firstAuthor: true,
-    topics: ['Microwave–Optical Transduction', 'Rydberg Excitons', 'Cu₂O'],
-    summary:
-      'Doctoral dissertation investigating solid-state microwave-to-optical frequency conversion using giant dipole transitions between Rydberg exciton states in cryogenic Cu₂O crystals, combining spectroscopy, resonator engineering, and numerical modelling.',
-    bibtex: `@phdthesis{wong2026microwave,
-  title={Microwave-to-optical Conversion via Rydberg Excitons in Cu2O},
-  author={Wong, Horatio Q.X.},
-  url={https://etheses.durham.ac.uk/id/eprint/16830/},
-  year={2026},
-  school={Durham University}
-}`,
   },
   {
     id: 'brewin2024microwave',
@@ -73,21 +47,6 @@ export const publications: Publication[] = [
     year: 2024,
     publisher: 'IOP Publishing',
     url: 'https://iopscience.iop.org/article/10.1088/1367-2630/ad8c74',
-    type: 'Journal',
-    featured: true,
-    topics: ['Ultrastrong Driving', 'Rydberg Excitons', 'Microwave–Optical Transduction', 'Cu₂O'],
-    summary:
-      'Explores Rydberg excitons in Cu₂O subjected to microwave fields where the Rabi frequency rivals the transition frequency, comparing cryogenic absorption spectra with non-perturbative Floquet theory.',
-    bibtex: `@article{brewin2024microwave,
-  title={Microwave-optical spectroscopy of Rydberg excitons in the ultrastrong driving regime},
-  author={Brewin, Alistair and Gallagher, Liam AP and Pritchett, Jonathan D and Wong, Horatio QX and Potvliege, Robert M and Clark, Stewart J and Jones, Matthew PA},
-  journal={New Journal of Physics},
-  volume={26},
-  number={11},
-  pages={113018},
-  year={2024},
-  publisher={IOP Publishing}
-}`,
   },
   {
     id: 'pritchett2024giant',
@@ -108,21 +67,6 @@ export const publications: Publication[] = [
     year: 2024,
     publisher: 'AIP Publishing',
     url: 'https://doi.org/10.1063/5.0192710',
-    type: 'Journal',
-    featured: true,
-    topics: ['Microwave–Optical Transduction', 'Nonlinear Optics', 'Rydberg Excitons', 'Cu₂O'],
-    summary:
-      'Reports an exceptionally large cross-Kerr nonlinearity between microwave and optical fields mediated by Rydberg excitons in Cu₂O, benchmarking a solid-state counterpart to atomic Rydberg electrometry and transduction.',
-    bibtex: `@article{pritchett2024giant,
-  title={Giant microwave--optical Kerr nonlinearity via Rydberg excitons in cuprous oxide},
-  author={Pritchett, Jon D and Gallagher, Liam AP and Brewin, Alistair and Wong, Horatio QX and Langbein, Wolfgang and Lynch, Stephen A and Adams, C Stuart and Jones, Matthew},
-  journal={APL Photonics},
-  volume={9},
-  number={3},
-  year={2024},
-  publisher={AIP Publishing},
-  url={https://doi.org/10.1063/5.0192710}
-}`,
   },
   {
     id: 'gerblich2024advantages',
@@ -138,17 +82,6 @@ export const publications: Publication[] = [
     ],
     venue: 'arXiv preprint arXiv:2407.06663',
     year: 2024,
-    arxivId: '2407.06663',
     url: 'https://arxiv.org/abs/2407.06663',
-    type: 'Preprint',
-    topics: ['Quantum Computing', 'Quantum Walks'],
-    summary:
-      'Demonstrates how multistage continuous-time quantum walks achieve favorable scaling and reduced classical parameter-optimization overhead relative to QAOA on combinatorial optimization benchmarks.',
-    bibtex: `@article{gerblich2024advantages,
-  title={Advantages of multistage quantum walks over QAOA},
-  author={Gerblich, Lasse and Dasanjh, Tamanna and Wong, Horatio QX and Ross, David and Novo, Leonardo and Chancellor, Nicholas and Kendon, Viv},
-  journal={arXiv preprint arXiv:2407.06663},
-  year={2024}
-}`,
   },
 ];

@@ -2,8 +2,9 @@ import React, { useEffect, useState } from 'react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { BioSection } from './components/BioSection';
-import { ResearchSection } from './components/ResearchSection';
-import { PublicationsSection } from './components/PublicationsSection';
+import { ResearchAndPublicationsSection } from './components/ResearchAndPublicationsSection';
+import { ConferencesSection } from './components/ConferencesSection';
+import { TeachingSection } from './components/TeachingSection';
 import { UpdatesAndExperience } from './components/UpdatesAndExperience';
 import { Footer } from './components/Footer';
 
@@ -14,8 +15,6 @@ export const App: React.FC = () => {
     }
     return false;
   });
-
-  const [subsetFilter, setSubsetFilter] = useState<{ ids: string[]; label: string } | null>(null);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -34,13 +33,9 @@ export const App: React.FC = () => {
       <main>
         <Hero />
         <BioSection />
-        <ResearchSection
-          onSelectTopicFilter={(ids, label) => setSubsetFilter({ ids, label })}
-        />
-        <PublicationsSection
-          subsetFilter={subsetFilter}
-          onClearSubsetFilter={() => setSubsetFilter(null)}
-        />
+        <ResearchAndPublicationsSection />
+        <ConferencesSection />
+        <TeachingSection />
         <UpdatesAndExperience />
       </main>
       <Footer />

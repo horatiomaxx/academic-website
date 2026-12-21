@@ -1,5 +1,6 @@
 import React from 'react';
 import { academicProfile } from '../data/profile';
+import { RichText } from './RichText';
 
 export const BioSection: React.FC = () => {
   return (
@@ -34,7 +35,7 @@ export const BioSection: React.FC = () => {
           <div className="lg:col-span-8">
             <div className="space-y-4 text-base leading-relaxed text-ink-soft sm:text-[17px] dark:text-night-soft">
               {academicProfile.bio.map((para, idx) => (
-                <p key={idx}>{para}</p>
+                <p key={idx}><RichText text={para} /></p>
               ))}
             </div>
           </div>

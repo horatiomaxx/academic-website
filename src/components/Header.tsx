@@ -9,8 +9,9 @@ interface HeaderProps {
 
 const navItems = [
   { label: 'About', href: '#about' },
-  { label: 'Research', href: '#research' },
-  { label: 'Publications', href: '#publications' },
+  { label: 'Research & Publications', href: '#research' },
+  { label: 'Conferences', href: '#conferences' },
+  { label: 'Teaching', href: '#teaching' },
   { label: 'Updates', href: '#updates' },
   { label: 'Contact', href: '#contact' },
 ];
